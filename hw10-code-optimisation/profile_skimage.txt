@@ -1,0 +1,16 @@
+Timer unit: 1e-06 s
+
+Total time: 0.035694 s
+File: hw10-code-optimisation/hw10_optimisation.py
+Function: res_skimage at line 37
+
+Line #      Hits         Time  Per Hit   % Time  Line Contents
+==============================================================
+    37                                           def res_skimage(imgs):
+    38         1          9.3      9.3      0.0      new_size = (imgs[1].shape[0] // 2, imgs[1].shape[1] // 2)
+    39         1          0.5      0.5      0.0      res_im = []
+    40       201        100.8      0.5      0.3      for im in imgs:
+    41       200      35426.0    177.1     99.2          image_resized = resize(im, new_size, anti_aliasing=True)   # bottleneck
+    42       200         69.2      0.3      0.2          res_im.append(image_resized)
+    43         1         88.2     88.2      0.2      return np.asarray(res_im)
+

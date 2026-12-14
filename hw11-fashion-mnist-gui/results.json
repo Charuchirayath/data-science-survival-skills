@@ -1,0 +1,7 @@
+{
+  "test_accuracy_keras": 0.9107,
+  "test_accuracy_tflite": 0.9104,
+  "tflite_size_kb": 230,
+  "final_val_accuracy": 0.9247,
+  "parameters": 225418
+}

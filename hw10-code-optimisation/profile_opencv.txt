@@ -1,0 +1,14 @@
+Timer unit: 1e-06 s
+
+Total time: 0.00290774 s
+File: hw10-code-optimisation/hw10_optimisation.py
+Function: res_opencv at line 46
+
+Line #      Hits         Time  Per Hit   % Time  Line Contents
+==============================================================
+    46                                           def res_opencv(imgs):
+    47         1          6.1      6.1      0.2      new_size = (imgs[1].shape[0] // 2, imgs[1].shape[1] // 2)
+    48                                               # cv2.resize expects (width, height)
+    49         1       2862.2   2862.2     98.4      res_im = [cv2.resize(im, (new_size[1], new_size[0]), interpolation=cv2.INTER_LINEAR) for im in imgs]
+    50         1         39.5     39.5      1.4      return np.asarray(res_im)
+

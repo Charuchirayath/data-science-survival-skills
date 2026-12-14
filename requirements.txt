@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+scikit-image
+statsmodels
+umap-learn
+albumentations
+opencv-python
+h5py
+numba
+line_profiler
+tensorflow
+kivy
